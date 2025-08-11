@@ -1,0 +1,112 @@
+:root {
+  /* Colors */
+  --color-primary-hex: #1f3251;
+
+  --color-secondary-hex: #d6e2f0;
+
+  --color-tertiary-hex: #7b879d;
+
+  /* Spacing system (px) */
+  --spacing-2: 2px;
+  --spacing-4: 4px;
+  --spacing-8: 8px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+  --spacing-32: 32px;
+  --spacing-48: 48px;
+  --spacing-64: 64px;
+  --spacing-80: 80px;
+  --spacing-96: 96px;
+  --spacing-128: 128px;
+
+  /* Font weights */
+  --font-weight-default: 400;
+  --font-weight-medium: 500;
+  --font-weight-semi-bold: 600;
+  --font-weight-bold: 700;
+
+  /* Line heights */
+  --line-height-default: 1;
+  --line-height-small: 1.05;
+  --line-height-paragraph: 1.6;
+
+  /* Letter Spacing */
+  --letter-spacing-negative: -0.5px;
+  --letter-spacing-positive: 1.2px;
+
+  /* Font Family */
+  --font-family-outfit: "Outfit", sans-serif;
+
+  /* Typography Scale from image */
+  --h1-headline-font-size: 22px;
+  --h1-headline-font-weight: var(--font-weight-bold); /* 700 */
+
+  --body-text-font-size: 15px;
+  --body-text-font-weight: var(--font-weight-semi-bold); /* 600 */
+
+  --footer-text-font-size: 11px;
+  --footer-text-font-weight: var(--font-weight-default); /* 400 */
+
+  /* Image properties */
+  --image-width: 280px;
+  --image-height: 280px;
+  --image-border-radius: 15px;
+}
+
+/* General */
+
+html {
+  font-size: 62.5%;
+}
+body {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2.2rem;
+  min-height: 100vh;
+  place-items: center;
+  place-content: center;
+  font-size: 1.5rem;
+  font-family: var(--font-family-outfit);
+  font-weight: var(--font-weight-default);
+  background-color: var(--color-secondary-hex);
+  color: #1f3251;
+}
+.qr-card {
+  display: grid;
+  gap: 1.6rem;
+  background-color: #fff;
+  padding: 1.8rem;
+  padding-bottom: 3.2rem;
+  border-radius: 1.4rem;
+  text-align: center;
+  max-width: 31.5rem;
+}
+.card-img {
+  width: 28rem;
+  height: 28rem;
+  border-radius: 1.5rem;
+}
+.card-text {
+  display: grid;
+  gap: 1.6rem;
+}
+.card-title {
+  font-size: 2.2rem;
+  font-weight: var(--font-weight-bold);
+}
+
+.card-description {
+  font-size: 1.5rem;
+  color: var(--color-tertiary-hex);
+}
+
+.attribution {
+  font-size: 1.5rem;
+  font-weight: var(--font-weight-medium);
+}
+.attribution a:link,
+.attribution a:active {
+  color: #1f3251;
+}
